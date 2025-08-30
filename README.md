@@ -1,0 +1,2 @@
+# ECE-745-All-Porjects_RTL_Design_and_Simulation_of_an_I2C_Multi-Bus-Master
+This project implements a configurable I²C Multi-Bus (IICMB) Master controller in VHDL, designed for integration into SoCs using Avalon-MM and Wishbone bus interfaces. The controller manages multiple I²C buses, supporting communication with standard I²C devices while ensuring proper arbitration, sequencing, and bus state handling.
