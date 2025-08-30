@@ -1,0 +1,2 @@
+var g_data = {"22":[21,"i2c_bus",1],"23":[21,"wb_bus",1],"25":[24,"wishbone_inst0",1],"26":[24,"regblock_inst9",1],"28":[27,"mbyte_inst0",1],"29":[27,"mbit_inst0",1],"32":[31,"scl_filter",1],"33":[31,"sda_filter",1],"34":[31,"bus_state_inst0",1],"31":[30,"scl_sda_gen(0)/conditioner_inst0",1],"30":[27,"conditioner_mux_inst0",1],"27":[24,"iicmb_m_inst0",1],"24":[21,"DUT",1],"21":[-1,"top",1],"36":[-1,"wb_pkg",1],"64":[-1,"i2c_pkg",1],"80":[-1,"i2cmb_env_pkg",1],"99":[-1,"iicmb_pkg",1]};
+processInstLinks(g_data);

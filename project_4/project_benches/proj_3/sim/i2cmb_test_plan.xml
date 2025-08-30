@@ -1,0 +1,442 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Microsoft Office User</LastAuthor>
+  <Created>2022-04-11T17:59:11Z</Created>
+  <LastSaved>2022-04-11T18:11:45Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>11865</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="14" ss:Bold="1"/>
+   <Interior ss:Color="#99CCFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="14" ss:Bold="1"/>
+   <Interior ss:Color="#99CCFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Bold="1"/>
+   <Interior ss:Color="#CCFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior ss:Color="#CCFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Bold="1"/>
+   <Interior ss:Color="#CCFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior ss:Color="#BFBFBF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+  </Style>
+  <Style ss:ID="s71">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior ss:Color="#CCFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#000000"/>
+   </Borders>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="26" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="52.5" ss:DefaultRowHeight="15">
+   <Column ss:AutoFitWidth="0" ss:Width="105" ss:Span="6"/>
+   <Row ss:AutoFitHeight="0" ss:Height="33"/>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s62"><Data ss:Type="String">#</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Section</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Description</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Link</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Type</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Weight</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Goal</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">1</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">I2CMB DUT Registers</Data></Cell>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">1.1000000000000001</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Register Values</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Validate initial register settings post-reset.</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">assert_default_register_value</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Register Invalid Addresses</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Detect access attempts to undefined register locations.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">assert_invalid_address</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1.3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">FSMR Read Only Access</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Confirm FSMR register remains write-protected.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">assert_fsmr_write</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1.4</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">CMDR Status Bits Access</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Prevent modification of CMDR register’s status flags.</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">assert_cmdr_status_bit_write</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">1.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Register Valid Addresses</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Verify accessibility of all defined registers.</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">coverage_register_cg</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">CoverGroup</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">1.6</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Register Field Access</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Check that field-level permissions are enforced correctly.</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">assert_register_access</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">2</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">I2CMB Directed Tests</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">2.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Start Followed by Stop</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Validate functionality of start immediately followed by stop.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_start_stop</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">2.2000000000000002</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Start Followed by Single Read</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Confirm successful data read after start condition.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_single_read_data</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2.2999999999999998</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Start Followed by 32 Reads</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Confirm uninterrupted reading of 32 bytes post start.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_cont_read_data</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2.4</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Start Followed by Single Write</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Verify single write functionality after start signal.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_single_write_data</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">2.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Start Followed by 32 Writes</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ensure 32 continuous bytes can be written post-start.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_cont_write_data</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">2.6</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Repeated Start Condition</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Verify that issuing back-to-back start signals is handled correctly.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_repeated_start</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">2.7</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Single Alternate Write/Read</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Confirm alternating write and read works correctly for a single cycle.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_single_alt_read_write</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">2.8</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">32 Alternate Write/Read</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Validate continuous alternate read/write of 32 bytes post start.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_cont_alt_read_write</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2.9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Slave Address Mismatch</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Detect slave address mismatches and verify error handling.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test_slave_address_mismatch</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">test</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">3</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">I2CMB Functional Tests</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">3.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">FSM States</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Check if all FSM states are triggered during simulation.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">coverage_fsm_cg</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">CoverGroup</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">3.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">FSM Illegal Transitions</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Identify and prevent invalid FSM transitions.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">coverage_fsm_cg::illegal_transition</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Coverpoint</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">3.3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">IRQ Clear on CMDR Read</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ensure IRQ flag is reset after CMDR read operation.</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">assert_irq_clr</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">3.4</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">CSR Bus Captured Status</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Validate that CSR captures the bus busy status correctly.</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">assert_csr_bc</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Assertion</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">4</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">I2CMB Code Coverage</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="102.75">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">4.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">RTL Core</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ensure full statement and branch coverage for all RTL components.</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">/top/DUT</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Instance</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Unsynced/>
+   <Zoom>85</Zoom>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>11</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
